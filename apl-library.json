@@ -1,0 +1,20 @@
+{
+  "name": "pycountry",
+  "package": "pycountry",
+  "version": "1.0.0",
+  "title": "مكتبة pycountry — الدول والعملات واللغات للغة APL",
+  "description": "الدول والعملات واللغات. كلمات عربية للغة APL تلف حزمة pycountry.",
+  "entry": "pycountry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycountry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycountry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycountry"
+}
